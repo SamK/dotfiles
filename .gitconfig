@@ -171,7 +171,11 @@
     # http://stackoverflow.com/questions/28017249/what-does-diff-mnemonicprefix-do
     mnemonicprefix = true
 [diff "json"]
+         # key ordering is rearranged alphabetically wit "-S"
          textconv = jq -S .
+[diff "yaml"]
+    # textconv = yq 'sort_keys(..)'
+
 [diff]
     algorithm = histogram
 # colors

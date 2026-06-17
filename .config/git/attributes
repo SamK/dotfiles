@@ -1,2 +1,4 @@
 *.pdf binary
 *.json diff=json
+*.yaml  diff=yaml
+*.yml  diff=yaml
