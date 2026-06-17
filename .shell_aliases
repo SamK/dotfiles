@@ -96,6 +96,8 @@ alias tmux='TERM=xterm-256color /usr/bin/tmux'
 
 tmux-reattach () {
     AS=$(tmux ls -F '#{session_attached} #{session_name}' | grep -v '^0' | cut -d ' ' -f 2-)
+    echo tmux a -d -t "$AS"
+    sleep 1
     tmux a -d -t "$AS"
 }
 
@@ -199,6 +201,8 @@ alias yaml2python="lcad convert --from yaml --to python"
 
 # Terraform
 alias tf=terraform
+alias terraform-docs="docker run --rm --volume \"\$PWD:/work\" -u $(id -u):$(id -g) -w /work quay.io/terraform-docs/terraform-docs:0.20.0"
+
 
 # yaml validation
 # requires a file as argument
@@ -288,6 +292,7 @@ alias json-diff="jd -set"
 #
 
 alias g='git'
+alias gi='git'
 alias qgit='git'
 alias ggit='git'
 alias gti='git'

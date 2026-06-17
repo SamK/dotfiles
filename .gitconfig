@@ -103,12 +103,21 @@
     merge-log = merge --log=100 --no-ff --edit
     merge-log-d = "!git merge --log=100 --no-ff --edit \"$1\" && git branch -D \"$1\" || git merge --abort #"
 
-    precommit = diff --cached --diff-algorithm=minimal -w
+    # print the root directory of the repository
     root = rev-parse --show-toplevel
+
+    #
+    # git diff facilitators
+    #
+
+    doH = diff origin/HEAD
+    # print a diff of the staged files
+    staged = diff --cached --diff-algorithm=minimal -w
     diff-chars = diff --color-words --word-diff-regex=.
     diff-words = diff --color-words --word-diff-regex='\\w+|.'
     show-words = show --color-words --word-diff-regex='\\w+|.'
     show-fuller = show --format=fuller
+
     refresh-remote-branches = "!for r in $(git remote) ; do git remote update $r --prune ; done"
     blame-no-textconv = blame --no-textconv
 

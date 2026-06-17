@@ -7,7 +7,7 @@ export LC_CTYPE="en_US.UTF-8"
 export VISUAL=vim
 export EDITOR=vim
 export MOLECULE_NO_LOG=false
-export ANSIBLE_STDOUT_CALLBACK=yaml
+export ANSIBLE_CALLBACK_RESULT_FORMAT=yaml
 export ANSIBLE_COLOR_DEBUG=blue
 export ANSIBLE_FORCE_COLOR=1
 export LESS="-RFXi"
@@ -20,6 +20,10 @@ LP_MARK_SHLVL='\'
 LP_ENABLE_KUBE_NAMESPACE=1
 LP_ENABLE_KUBECONTEXT=1
 
+# bat
+export BAT_THEME="Solarized (dark)"
+
 # system76 hybdrid mode
 #export __NV_PRIME_RENDER_OFFLOAD=1
 #export __GLX_VENDOR_LIBRARY_NAME=nvidia
+#
